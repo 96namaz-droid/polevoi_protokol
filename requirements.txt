@@ -1,0 +1,15 @@
+# Зависимости для Telegram бота
+aiogram>=3.10.0
+python-dotenv>=1.0.0
+openai>=1.12.0
+pydub>=0.25.1
+httpx>=0.25.0
+audioop-lts>=0.2.0
+imageio-ffmpeg>=0.6.0
+gigachat>=0.1.0
+
+# Для конвертации аудио (нужен ffmpeg)
+# Установите ffmpeg отдельно:
+# Windows: https://ffmpeg.org/download.html
+# Или через chocolatey: choco install ffmpeg
+
